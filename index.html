@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TasteQuest🍴</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>TasteQuest 🍴</h1>
+    <p>“Meals Without Limits”</p>
+  </header>
+
+  <main>
+    <!-- search -->
+    <form id="search-form">
+      <input type="text" id="search-input" placeholder="Type a craving (e.g. chicken)" />
+      <button type="submit">Cook It</button>
+    </form>
+
+    <!-- controls -->
+    <div class="controls">
+      <button id="random-btn">🎲Surprise Me</button>
+      <span id="message"></span>
+    </div>
+
+    <!-- results grid -->
+    <section id="results" class="results"></section>
+  </main>
+
+  <!-- modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="close-btn">✕</button>
+      <div id="modal-details"></div>
+    </div>
+  </div>
+
+  
+
+  <script src="main.js"></script>
+</body>
+</html>
